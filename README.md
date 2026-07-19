@@ -190,21 +190,21 @@ Predictive analytics project forecasting Premier League standings using team per
 
 </td>
 
-<td width="50%">
+<td width="50%" >
 
-<h2>🚀 Coming Soon</h2>
+<h2>🛡️ Financial Fraud Detection with Machine Learning</h2>
 
-<b>Python • AI • Automation</b>
+<b>Python • Machine Learning • XGBoost • TensorFlow • Scikit-Learn</b>
 
 <br><br>
 
-More exciting projects are on the way, including fraud analytics, machine learning, AI-powered applications, workflow automation, and intelligent business solutions.
+Exploratory data analysis with the focus to identify which AI driven technique is the most effective in detecting financial fraud.
+
+<br><br>
+
+➡️ <a href="https://github.com/ValdoAndrade/Preventing-and-detecting-financial-fraud-with-machine-learning"><b>View Project</b></a>
 
 </td>
-
-</tr>
-
-</table>
 ---
 
 # 📊 GitHub Statistics
