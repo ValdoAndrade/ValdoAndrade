@@ -62,7 +62,7 @@ I'm currently expanding my knowledge into:
 - AI Agents
 - Vibe Coding
 
-My long-term goal is to establish an **AI Automation Agency** that helps businesses automate processes using AI-powered workflows.
+
 
 ---
 
@@ -266,20 +266,6 @@ https://www.tiktok.com/@thedata_explorer
 
 https://www.youtube.com/@Valdothedataexplorer
 
----
-
-# 🎯 2027 Vision
-
-By 2027 my goal is to launch an **AI Automation Agency** focused on helping businesses automate repetitive tasks using:
-
-- AI Agents
-- Python
-- n8n
-- Make
-- OpenAI APIs
-- Business Process Automation
-- Intelligent Workflows
-- Data Analytics
 
 ---
 
