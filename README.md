@@ -287,7 +287,16 @@ https://www.youtube.com/@Valdothedataexplorer
 
 </p>
 
----
+<div align="center">
+
+### 🌐 Explore My Portfolio
+
+Looking for more projects, dashboards, case studies, and AI automation work?
+
+👉 **Visit my portfolio:** **https://yourportfolio.com**
+
+</div>
+
 
 <div align="center">
 
