@@ -42,11 +42,11 @@
 
 # 👨🏻‍💻 About Me
 
-I'm a **Fraud Data Analyst** passionate about transforming raw data into meaningful business insights.
+I'm a **Fraud Data Analyst** passionate about transforming complex datasets into meaningful business insights.
 
 My career has been built around solving analytical problems using **SQL**, **Power BI**, **Excel**, and **Python**, helping businesses make smarter, data-driven decisions.
 
-At **Markerstudy Distribution**, I work with fraud data, dashboards, reporting, automation and analytical solutions that improve operational efficiency and support fraud investigations.
+Currently, I work with fraud data, dashboards, reporting, automation and analytical solutions that improve operational efficiency and support fraud investigations.
 
 Outside of work, I create educational content through **The Data Explorer**, where I share tutorials, project ideas and career advice with aspiring Data Analysts.
 
