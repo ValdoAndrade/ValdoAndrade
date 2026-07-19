@@ -140,25 +140,33 @@ I'm currently expanding my knowledge into:
 
 <td width="50%">
 
-## 🛒 UK Supermarket Price Analysis
+<h2>🛒 UK Supermarket Price Analysis</h2>
 
-SQL • Power BI
+<b>SQL • Power BI</b>
+
+<br><br>
 
 Price comparison across five major UK supermarkets using SQL and interactive Power BI dashboards.
 
-➡️ **View Project**
+<br><br>
+
+➡️ <a href="https://github.com/ValdoAndrade/UK-supermarket-industry-"><b>View Project</b></a>
 
 </td>
 
 <td width="50%">
 
-## 💳 Financial Fraud Detection
+<h2>✈️ US Airline Delays Analysis</h2>
 
-Python • Machine Learning
+<b>Excel • Power BI</b>
 
-Fraud detection model comparing multiple machine learning algorithms to identify fraudulent transactions.
+<br><br>
 
-➡️ **View Project**
+Interactive analysis of US airline delays (2019–2020), exploring delays, cancellations, airport performance, and operational trends through data visualization.
+
+<br><br>
+
+➡️ <a href="https://github.com/ValdoAndrade/US-Airline-delays-2019-and-2020"><b>View Project</b></a>
 
 </td>
 
@@ -168,28 +176,35 @@ Fraud detection model comparing multiple machine learning algorithms to identify
 
 <td width="50%">
 
-## ⚽ Premier League Prediction
+<h2>⚽ Premier League Title Prediction 2025/26</h2>
 
-Python • Excel
+<b>Python • Excel</b>
 
-Predictive analytics project forecasting football outcomes using statistical modelling.
+<br><br>
 
-➡️ **View Project**
+Predictive analytics project forecasting Premier League standings using team performance metrics, weighted scoring, and simulation techniques.
+
+<br><br>
+
+➡️ <a href="https://github.com/ValdoAndrade/Premier-League-Tittle-Prediction-25-26"><b>View Project</b></a>
 
 </td>
 
 <td width="50%">
 
-Coming Soon 🚀
+<h2>🚀 Coming Soon</h2>
 
-More analytics and AI projects...
+<b>Python • AI • Automation</b>
+
+<br><br>
+
+More exciting projects are on the way, including fraud analytics, machine learning, AI-powered applications, workflow automation, and intelligent business solutions.
 
 </td>
 
 </tr>
 
 </table>
-
 ---
 
 # 📊 GitHub Statistics
