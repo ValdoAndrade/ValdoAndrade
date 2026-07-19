@@ -28,13 +28,15 @@
 
 💼 Fraud Data Analyst @ **Markerstudy Distribution**
 
-🎓 MSc Business Analytics (Merit)
+🎓 MSc Business Analytics 
+
+🎓 BA(Hons) Business Management 
 
 📍 Manchester, United Kingdom
 
 📱 Sharing Data Analytics content with **1,300+ followers on TikTok**
 
-🚀 Building towards launching my own **AI Automation Agency in 2027**
+
 
 </div>
 
