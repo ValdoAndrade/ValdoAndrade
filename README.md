@@ -310,7 +310,7 @@ https://www.youtube.com/@Valdothedataexplorer
 
 Looking for more projects, dashboards, case studies, and AI automation work?
 
-👉 **Visit my portfolio:** **https://yourportfolio.com**
+👉 **Visit my portfolio:** **https://valdoandrade.github.io/**
 
 </div>
 
